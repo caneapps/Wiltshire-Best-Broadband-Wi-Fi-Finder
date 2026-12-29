@@ -1,5 +1,173 @@
 [
   {
+    "timestamp": "2026-12-29T12:54:39.023Z",
+    "runId": "run-1798548879023",
+    "success": true,
+    "scrapedCount": 18,
+    "updatedCount": 22,
+    "reviewRequiredCount": 2,
+    "failedSources": [
+      "airband",
+      "trooli",
+      "wessex",
+      "truespeed",
+      "gigaclear",
+      "voneus"
+    ],
+    "logs": [
+      {
+        "providerId": "zzoomm",
+        "status": "review_required",
+        "info": "Package 'function  \nvar datadogUser  null\nf' processed. Status: review_required. Warnings: Suspicious price change of 78.0% (Old: £100, New: £22)."
+      },
+      {
+        "providerId": "zzoomm",
+        "status": "approved",
+        "info": "Package 'Choose 1000 Mbps and get up to 100 cash' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "zzoomm",
+        "status": "approved",
+        "info": "Package 'Find your home broadband deal\n\t\t\t\t\n\nWhet' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "airband",
+        "status": "source_failed",
+        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
+      },
+      {
+        "providerId": "trooli",
+        "status": "source_failed",
+        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
+      },
+      {
+        "providerId": "wessex",
+        "status": "source_failed",
+        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
+      },
+      {
+        "providerId": "truespeed",
+        "status": "source_failed",
+        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
+      },
+      {
+        "providerId": "gigaclear",
+        "status": "source_failed",
+        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
+      },
+      {
+        "providerId": "voneus",
+        "status": "source_failed",
+        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
+      },
+      {
+        "providerId": "openreach",
+        "status": "approved",
+        "info": "Package 'Fibre broadband - Full Fibre FTTC and C' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "bt",
+        "status": "approved",
+        "info": "Package 'Broadband  Home Broadband  Line Rental' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "ee",
+        "status": "approved",
+        "info": "Package 'EE Broadband Deals For December 2026  H' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "ee",
+        "status": "approved",
+        "info": "Package '26992699 a month00 one-off3099 F' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "ee",
+        "status": "approved",
+        "info": "Package 'Fast300Mbps Core Broadband24 month contr' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "sky",
+        "status": "approved",
+        "info": "Package 'Sky Standard Lite' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "talktalk",
+        "status": "approved",
+        "info": "Package 'Great Value Broadband Provider  Smarter' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "talktalk",
+        "status": "approved",
+        "info": "Package 'More guests More gadgets Less Wi-Fi wo' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "talktalk",
+        "status": "approved",
+        "info": "Package 'Fixed Speed Wi-FiSpeeds of 65 150 500' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "vodafone",
+        "status": "approved",
+        "info": "Package 'HomeBroadbandOur best broadband dealsPow' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "vodafone",
+        "status": "approved",
+        "info": "Package 'Compare our broadband plansOur plans are' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "plusnet",
+        "status": "approved",
+        "info": "Package 'Our Best Broadband Deals  Best Broadban' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "plusnet",
+        "status": "review_required",
+        "info": "Package 'iframe titlegtm height0 srchttp' processed. Status: review_required. Warnings: Suspicious price change of 200.0% (Old: £25, New: £75)."
+      },
+      {
+        "providerId": "plusnet",
+        "status": "approved",
+        "info": "Package 'Broadband Packages' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "zen",
+        "status": "approved",
+        "info": "Package 'function w d s l i \n        wl' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "virgin",
+        "status": "approved",
+        "info": "Package 'Broadband Deals From 2299m  December' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "virgin",
+        "status": "approved",
+        "info": "Package 'body \n        --header-color var--col' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "virgin",
+        "status": "approved",
+        "info": "Package 'Home working and streamingPowers 10 dev' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "three5g",
+        "status": "approved",
+        "info": "Package '4G  5G Home Broadband Deals  Unlimited' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "three5g",
+        "status": "approved",
+        "info": "Package 'Unlimited data\n 12 month plan' processed. Status: approved. Warnings: None"
+      },
+      {
+        "providerId": "starlink",
+        "status": "approved",
+        "info": "Package 'Starlink Standard Lite' processed. Status: approved. Warnings: None"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T13:32:35.561Z",
     "runId": "run-1798464755561",
     "success": true,
@@ -8395,178 +8563,6 @@
         "providerId": "talktalk",
         "status": "source_failed",
         "info": "Scrape error occurred: The operation was aborted due to timeout. Retained existing cached offers."
-      },
-      {
-        "providerId": "vodafone",
-        "status": "approved",
-        "info": "Package 'HomeBroadbandOur best broadband dealsFul' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "vodafone",
-        "status": "approved",
-        "info": "Package 'Compare our broadband plansOur plans are' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "vodafone",
-        "status": "approved",
-        "info": "Package 'Vodafone Broadband Vodafone Pro 4 Broadb' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "plusnet",
-        "status": "review_required",
-        "info": "Package 'Our Best Broadband Deals  Best Broadban' processed. Status: review_required. Warnings: Suspicious price change of 56.0% (Old: £50, New: £21.99)."
-      },
-      {
-        "providerId": "plusnet",
-        "status": "review_required",
-        "info": "Package 'iframe titlegtm height0 srchttp' processed. Status: review_required. Warnings: Suspicious price change of 50.0% (Old: £50, New: £75)."
-      },
-      {
-        "providerId": "plusnet",
-        "status": "approved",
-        "info": "Package 'Broadband Packages' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "zen",
-        "status": "approved",
-        "info": "Package 'function w d s l i \n        wl' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "virgin",
-        "status": "approved",
-        "info": "Package 'Broadband Deals from 2399month  Nove' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "virgin",
-        "status": "approved",
-        "info": "Package 'Home broadband speeds for all your needs' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "virgin",
-        "status": "approved",
-        "info": "Package 'M250 Fibre BroadbandAveraging a download' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "three5g",
-        "status": "approved",
-        "info": "Package 'Unlimited data\n 12 month plan' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "starlink",
-        "status": "approved",
-        "info": "Package 'Starlink Standard Lite' processed. Status: approved. Warnings: None"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-08T11:25:20.808Z",
-    "runId": "run-1794137120808",
-    "success": true,
-    "scrapedCount": 18,
-    "updatedCount": 23,
-    "reviewRequiredCount": 3,
-    "failedSources": [
-      "airband",
-      "trooli",
-      "wessex",
-      "gigaclear",
-      "voneus"
-    ],
-    "logs": [
-      {
-        "providerId": "zzoomm",
-        "status": "review_required",
-        "info": "Package 'function  \nvar datadogUser  null\nf' processed. Status: review_required. Warnings: Suspicious price change of 78.0% (Old: £100, New: £22)."
-      },
-      {
-        "providerId": "zzoomm",
-        "status": "approved",
-        "info": "Package 'Choose 1000 Mbps and get up to 100 cash' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "zzoomm",
-        "status": "approved",
-        "info": "Package 'Find your home broadband deal\n\t\t\t\t\n\nWhet' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "airband",
-        "status": "source_failed",
-        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
-      },
-      {
-        "providerId": "trooli",
-        "status": "source_failed",
-        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
-      },
-      {
-        "providerId": "wessex",
-        "status": "source_failed",
-        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
-      },
-      {
-        "providerId": "truespeed",
-        "status": "approved",
-        "info": "Package 'windowdataLayer  windowdataLayer' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "truespeed",
-        "status": "approved",
-        "info": "Package 'Any speed just 20 a month' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "truespeed",
-        "status": "approved",
-        "info": "Package 'Speed' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "gigaclear",
-        "status": "source_failed",
-        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
-      },
-      {
-        "providerId": "voneus",
-        "status": "source_failed",
-        "info": "Scrape error occurred: HTTP fetch failed with code 404. Retained existing cached offers."
-      },
-      {
-        "providerId": "openreach",
-        "status": "approved",
-        "info": "Package 'Fibre broadband  Openreach' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "bt",
-        "status": "approved",
-        "info": "Package 'Broadband  Home Broadband  Line Rental' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "ee",
-        "status": "approved",
-        "info": "Package 'EE Broadband Deals For November 2026  H' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "ee",
-        "status": "approved",
-        "info": "Package 'Faster500Mbps Core Broadband24 month con' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "ee",
-        "status": "approved",
-        "info": "Package '30993099 a month1010 one-off4099' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "sky",
-        "status": "approved",
-        "info": "Package 'Sky Standard Lite' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "talktalk",
-        "status": "approved",
-        "info": "Package 'Great Value Broadband Provider  Smarter' processed. Status: approved. Warnings: None"
-      },
-      {
-        "providerId": "talktalk",
-        "status": "approved",
-        "info": "Package 'Cosier nights Busier homes Smarter Wi-' processed. Status: approved. Warnings: None"
       },
       {
         "providerId": "vodafone",
